@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 # Personal Homepage
 
 My personal homepage created for the SWE2021 course.
@@ -28,4 +27,3 @@ Open index.html in a web browser.
 
 ChatGPT was used to assist with the initial HTML
 and CSS implementation and English descriptions.
-EOF
